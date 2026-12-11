@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "summary": "Example blue cyberpunk decoration plan",
+  "theme": "cyberpunk",
+  "palette": ["#101A3A", "#24C8FF", "#A855F7"],
+  "objects": [
+    {
+      "kind": "decoration",
+      "object_id": 0,
+      "x": 120.0,
+      "y": 90.0,
+      "scale": 1.0,
+      "rotation": 0.0,
+      "color": "#24C8FF",
+      "z_order": 1
+    }
+  ],
+  "warnings": [
+    "Example only. object_id 0 is a placeholder and must never be applied."
+  ]
+}
