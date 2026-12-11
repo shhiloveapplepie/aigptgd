@@ -1,0 +1,11 @@
+{
+  "geode": "v6.1.0",
+  "gd": {
+    "android": "2.209"
+  },
+  "id": "deco.gpt",
+  "name": "DecoGPT",
+  "version": "v0.1.0",
+  "developer": "DecoGPT",
+  "description": "AI-assisted decoration planning for Geometry Dash Android."
+}
